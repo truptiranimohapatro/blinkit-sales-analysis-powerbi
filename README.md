@@ -21,7 +21,7 @@ This project analyzes Blinkit grocery sales data in a single, filter-driven Powe
 ## 🖼️ Dashboard Preview
 
 <p align="center">
-  <img src="Blinkit%20Dashboard.jpg" alt="Blinkit Sales Analysis Dashboard" width="100%">
+  <img src="Blinkit%20Dashboard.jpg" alt="Dashboard" width="100%">
 </p>
 
 ---
